@@ -1,4 +1,4 @@
-# ecomerce_jr - API REST
+# Jr_E-commerce
 
 API REST desarrollada con **Laravel** para gestionar productos, usuarios y pedidos de una tienda en línea.
 
